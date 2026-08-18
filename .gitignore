@@ -1,0 +1,9 @@
+# Configuración privada: NUNCA subir al repositorio
+config.json
+static/config.js
+google_maps_key.txt
+*.key
+.env
+.venv/
+__pycache__/
+*.pyc

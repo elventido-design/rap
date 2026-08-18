@@ -1,0 +1,11 @@
+{
+  "project": "MIRA TU VIDA 22",
+  "local_server": "http://127.0.0.1:5000",
+  "framework": "Flask",
+  "maps_service": "maps-embed-backend.googleapis.com",
+  "street_view": "Google Maps Embed API",
+  "secret_policy": "API key stored only in local config.json and generated static/config.js; both gitignored",
+  "install": "bash INSTALAR_PROYECTO_PRIVADO.sh",
+  "line_endings_fix": "bash FIX_BASH_FORMAT.sh",
+  "continuity_file": "AI_PROJECT_CONTEXT.md"
+}

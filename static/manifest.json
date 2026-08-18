@@ -1,0 +1,10 @@
+{
+  "name": "MIRA TU VIDA 22 — Mapa Ciudadano",
+  "short_name": "MIRA TU VIDA 22",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050707",
+  "theme_color": "#070909",
+  "icons": [],
+  "version": "2.0"
+}
